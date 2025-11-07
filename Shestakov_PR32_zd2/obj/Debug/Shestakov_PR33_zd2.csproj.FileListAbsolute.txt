@@ -1,0 +1,7 @@
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\bin\Debug\Shestakov_PR33_zd2.exe.config
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\bin\Debug\Shestakov_PR33_zd2.exe
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\bin\Debug\Shestakov_PR33_zd2.pdb
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\obj\Debug\Shestakov_PR33_zd2.csproj.AssemblyReference.cache
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\obj\Debug\Shestakov_PR33_zd2.csproj.CoreCompileInputs.cache
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\obj\Debug\Shestakov_PR33_zd2.exe
+C:\Users\328-11\Desktop\шестаков\олимпиада\Shestakov_PR33_zd2\obj\Debug\Shestakov_PR33_zd2.pdb
